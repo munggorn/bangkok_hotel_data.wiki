@@ -1,7 +1,7 @@
 Welcome to the bangkok_hotel_data wiki!
 
 # Table of Contents
-1. \Introduction
+1. Introduction
 2. Repo Structure
 3. Bangkok Hotel Data Analysis Procedure
 4. Deployment
