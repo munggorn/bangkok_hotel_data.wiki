@@ -80,17 +80,17 @@ I decided to deploy my Dash app on [Render Dashboard Web Service](https://dashbo
 
 1. Ensure that the necessary packages are listed in the requirements.txt file, which can be found in the same directory as the Dash app on your Git Repository
 
-2. Modified App.py by adding the server = app.server after initialize the Dash app
+2. Modified App.py by adding the server = app.server after initialize the Dash app  
 ![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/8a1c5b3a-2173-488c-8f60-2e63ce26b816)
 
 
-3. Go to [Render Dashboard Web Service](https://dashboard.render.com/select-repo?type=web), Paste your Public Git Repository, and Continue  
+3. Go to [Render Dashboard Web Service](https://dashboard.render.com/select-repo?type=web), Paste your Public Git Repository, and Continue   
 ![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/441152af-789e-451b-a50d-914e1abe0887)
 
-4. Begin the app deployment using the following configurations
-![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/7729b7bf-4828-4c01-a160-01c72f09cc26)  
+4. Begin the app deployment using the following configurations  
+![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/039896e6-c76f-4ffd-8cf6-acd67b43ec7f)
 
-[Here is the result!](https://bangkok-hotel-data-app.onrender.com/) 
+## [Here is the result!](https://bangkok-hotel-data-app.onrender.com/) 
 
 
 
