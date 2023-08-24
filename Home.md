@@ -36,11 +36,13 @@ bangkok_hotel_data This repository presents a comprehensive analysis of hotels i
 3. **Data Visualization:** After finalizing the computations for energy consumption and usable area, we showcase these outcomes using a graph. This graph delineates the relationship between energy consumption and usable area based on the raw data. The graph's inverse slope highlights the efficiency in terms of usable area per unit of energy consumption.
 
 
-![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/fdeaa928-bb3c-4ca7-8bab-0947e2239223)
+![newplot (3)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/aa3e1695-d2fb-47fc-be3e-641900c7480b)
+
 
 After visualizing the data, it becomes evident that there are outliers present. To address this, we have opted to employ the Interquartile Range (IQR) method to eliminate these outliers.
 
-![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/d4fca455-537a-45ee-9448-199e68cc76e4)
+![newplot (2)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/9ac8b64b-7902-4629-8298-ca01667fe302)
+
 
 Within the visualization, I have incorporated a benchmark line to represent the average energy consumption and a dash line to denote the average carbon emission. This really helped me to cluster the data in 4 groups.  
 *  Hotel with high efficiency, high carbon emission  
@@ -50,7 +52,48 @@ Within the visualization, I have incorporated a benchmark line to represent the 
 
 Furthermore, I have segmented the data based on the hotel size and class to facilitate a more detailed analysis.
 
-![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/540a3a1f-42c8-4914-940a-14e9947335a1)
+
+![newplot (1)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/aa62620d-b7cd-47a7-98b0-869ea940b718)
+
 
 
 We employed the K-means clustering method to segment the data into three distinct groups. The results indicate a clear clustering based on hotel size, which aligns with expectations; larger hotels typically have greater energy consumption. This observation corroborates with the raw data classifications which categorize establishments into three categories: hotels, lodgings, and bed & breakfasts.
+
+
+
+![newplot](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/5639f5b4-9fd3-4cf0-9ffc-10bcf6f09b15)
+
+For a more deep-dive analysis, I segmented the hotel data based on its classification. The visualization clearly indicates a predominance of 3-star hotels. Given the disparities across hotel classes, it's not equitable to apply a uniform efficiency and carbon emission baseline to all. Consequently, I've chosen to display energy consumption and usage separately for each hotel class.
+
+![newplot (4)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/ecfab666-34bd-4199-8fb1-be1e5ccc56cc)
+![newplot (5)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/bdcf2428-a36e-4a46-8cd6-bf9108debc0f)
+![newplot (6)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/d032af72-e5fb-4e6b-bfbf-5c1f9c9eb86f)
+![newplot (7)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/937cf078-c8ee-4d0e-bf72-ae6ae63f0f82)
+![newplot (8)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/21b4b096-a91f-4b7b-aab2-97cb60a2a26e)
+![newplot (9)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/5d0af52e-fba5-41e5-bf06-65f0f6206971)
+
+This visualization provides valuable insights into the performance of each hotel, allowing for a detailed assessment of energy consumption, usable area, efficiency, and carbon emissions across different hotel classes.
+
+# 4. Deployment
+
+I decided to deploy my Dash app on [Render Dashboard Web Service](https://dashboard.render.com/select-repo?type=web) because it's free and beginner-friendly. Here is the procedure to deploy the dash app on Render  
+
+1. Ensure that the necessary packages are listed in the requirements.txt file, which can be found in the same directory as the Dash app on your Git Repository
+
+2. Modified App.py by adding the server = app.server after initialize the Dash app
+![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/8a1c5b3a-2173-488c-8f60-2e63ce26b816)
+
+
+3. Go to [Render Dashboard Web Service](https://dashboard.render.com/select-repo?type=web), Paste your Public Git Repository, and Continue  
+![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/441152af-789e-451b-a50d-914e1abe0887)
+
+4. Begin the app deployment using the following configurations
+![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/7729b7bf-4828-4c01-a160-01c72f09cc26)  
+
+[Here is the result!](https://bangkok-hotel-data-app.onrender.com/) 
+
+
+
+
+
+
