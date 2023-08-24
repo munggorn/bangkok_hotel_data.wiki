@@ -13,11 +13,11 @@ bangkok_hotel_data This repository presents a comprehensive analysis of hotels i
 # 2. Repo Structure
 
 ├── py_module # python module for running the Dash app  
-│   ├── ExtractInput.py # extract the relevant column  
-│   ├── CalAssumption.py # calculate energy consumption and usable area  
-│   ├── Visualization.py # plot between energy consumption and usable area  
-│   ├── Criterion.py # calculate the criterion for data clustering on the dash app  
-│   └── App.py # create dash app  
+│ ├── ExtractInput.py # extract the relevant column  
+│ ├── CalAssumption.py # calculate energy consumption and usable area  
+│ ├── Visualization.py # plot between energy consumption and usable area  
+│ ├── Criterion.py # calculate the criterion for data clustering on the dash app  
+│ └── App.py # create dash app  
 ├── README.md  
 ├── bangkok_hotel_data.csv # input data  
 ├── bangkok_hotel_data_analyze.ipynb # jupyter notebook  
