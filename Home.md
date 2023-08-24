@@ -13,14 +13,26 @@ bangkok_hotel_data This repository presents a comprehensive analysis of hotels i
 # 2. Repo Structure
 
 ├── py_module
+
 │   ├── ExtractInput.py
+
 │   ├── CalAssumption.py
+
 │   ├── Visualization.py
+
 │   ├── Criterion.py
+
 │   └── App.py
+
 ├── README.md
+
 ├── bangkok_hotel_data.csv
+
 ├── bangkok_hotel_data_analyze.ipynb
+
 ├── refined_data.csv
+
 ├── relevant_data.csv
+
 └── requirements.txt
+
