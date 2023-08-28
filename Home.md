@@ -36,12 +36,14 @@ bangkok_hotel_data This repository presents a comprehensive analysis of hotels i
 3. **Data Visualization:** After finalizing the computations for energy consumption and usable area, we showcase these outcomes using a graph. This graph delineates the relationship between energy consumption and usable area based on the raw data. The graph's inverse slope highlights the efficiency in terms of usable area per unit of energy consumption.
 
 
-![newplot (3)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/aa3e1695-d2fb-47fc-be3e-641900c7480b)
+![newplot (10)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/e93e6758-c326-42c6-82ab-e310bdd1caaa)
+
 
 
 After visualizing the data, it becomes evident that there are outliers present. To address this, we have opted to employ the Interquartile Range (IQR) method to eliminate these outliers.
 
-![newplot (2)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/9ac8b64b-7902-4629-8298-ca01667fe302)
+
+![newplot (11)](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/a22faefd-b3e7-46ca-a0e8-6b72bf031a83)
 
 
 Within the visualization, I have incorporated a benchmark line to represent the average energy consumption and a dash line to denote the average carbon emission. This really helped me to cluster the data in 4 groups.  
