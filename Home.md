@@ -92,7 +92,7 @@ I decided to deploy my Dash app on [Render Dashboard Web Service](https://dashbo
 4. Begin the app deployment using the following configurations  
 ![image](https://github.com/munggorn/bangkok_hotel_data/assets/128501902/e81e353b-59c0-456a-ad59-95abd6c940d7)
 
-## [Here is the result!](https://bangkok-hotel-data-app.onrender.com/) 
+## [Here is the result!](https://bangkok-hotel-data-app-2.onrender.com/) 
 
 
 
